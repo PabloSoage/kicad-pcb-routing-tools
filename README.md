@@ -256,6 +256,11 @@ an ideal 100 Ω pair of the same length, so the difference is what the routing c
 
 ![skew](docs/img/skew.png)
 
+## Support
+
+This is made in spare time and given away. If it is useful to you, you can
+[buy me a coffee on Ko-fi](https://ko-fi.com/pablosoage). Nothing is locked behind it.
+
 ## License
 
 GPL-3.0-or-later (see `LICENSE`). `pns_drive.cpp` links KiCad, which is GPL-3.0-or-later.
